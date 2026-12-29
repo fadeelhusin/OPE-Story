@@ -65,7 +65,7 @@
     if (r.tq && r.tq.length) h += '<section><h2>Technical queries &amp; instructions</h2><div class="sbtbl"><table><thead><tr><th>TQ</th><th>Subject / why it applies</th><th>Status</th><th>Reply</th></tr></thead><tbody>' + r.tq.map(function (x) { var t = TQ[x[0]] || {}; return '<tr><th>' + lnk(x[0], t.u) + '</th><td>' + esc(t.s || '') + '<div class="sbs">' + esc(x[1]) + '</div></td><td>' + esc(t.st || '') + '</td><td class="sbs">' + esc((t.h || t.r || '').slice(0, 300)) + '</td></tr>'; }).join('') + '</tbody></table></div></section>';
     h += '<section><h2>Open actions</h2>' + (acts.length ? '<ol class="sbacts">' + acts.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ol>' : '<div class="sbs">None.</div>') + '</section>';
     h += '<section id="sbai"></section>';
-    h += '<footer class="sbs">Sources: JOH Finishes Register (Parts 001–005) · IFC Room Finishes Schedule AR-010560 · Opera House_Archive (SharePoint) · ' + now + '</footer></div>';
+    h += '<footer class="sbs">Sources: JOH Finishes Register (Parts 001–005) · IFC Room Finishes Schedule AR-010560 · Opera House_Archive (FileCloud) · ' + now + '</footer></div>';
     return h;
   }
   var CSS = '.sb{display:flex;flex-direction:column;gap:22px;padding-bottom:30px;font-family:"IBM Plex Sans",Arial,sans-serif;color:#1E2A33}.sb a{color:#8A5F1E;font-weight:600}' +
