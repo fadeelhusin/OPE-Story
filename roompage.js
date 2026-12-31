@@ -133,6 +133,7 @@
         var oth = LVS.filter(function (l) { return l !== lv && (l === d.baseLevel ? r.sd.length : ((r.sdL || {})[l] || []).length); });
         if (oth.length) h += '<details class="rp-tq-other"><summary>Other levels (' + oth.map(function (l) { return 'L' + l; }).join(', ') + ')</summary>' + oth.map(function (l) { return '<div class="rp-tq-g">Level ' + esc(l) + '</div>' + sdTbl(l === d.baseLevel ? r.sd : r.sdL[l]); }).join('') + '</details>';
       }
+      if (window.RoomDocs) h += RoomDocs.html(k, lv, { skip: r.sd.concat((r.sdL || {})[lv] || []).map(function (s) { return s.no; }).concat((r.tq || []).map(function (x) { return x[0]; })) });
       if (r.it.length) {
         h += '<h2 class="sec">Furniture, equipment &amp; fit-out</h2><div class="rp-list">';
         r.it.forEach(function (x) { h += '<div class="card rp-item"><b>' + esc(x.tag) + ' – ' + esc(x.pk) + '</b><span>' + esc(x.d) + '</span>' + (x.f ? '<span class="small">' + esc(x.f) + '</span>' : '') + (x.mts ? '<span class="small">' + esc(x.mts) + '</span>' : '') + '</div>'; });

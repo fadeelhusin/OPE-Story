@@ -9,7 +9,7 @@
     return '<span class="sbc ' + k + '">' + esc(c || '–') + '</span>';
   }
   function partOf(k) { var p = k.charAt(0); return /^[1-5]$/.test(p) ? '00' + p : ''; }
-  function codeMeaning(c) { return { A: 'Approved', B: 'Approved', C: 'No objection', G: 'Approved with comments – resubmit', E: 'Revise & resubmit', D: 'Rejected', O: 'For information' }[(c || '').charAt(0).toUpperCase()] || 'Awaiting reply'; }
+  function codeMeaning(c) { return { A: 'Approved', B: 'Approved', C: 'No objection', G: 'Approved with comments – resubmit', E: 'Revise & resubmit', D: 'Rejected', O: 'For information', R: 'Returned without code – resubmit', U: 'Under review' }[(c || '').charAt(0).toUpperCase()] || 'Awaiting reply'; }
   /* progress source: cloud (Claude version) or this device */
   function prog(k) {
     if (window.Cloud && Cloud.prog) { var p = Cloud.prog(k); if (p) return p; }
@@ -28,7 +28,7 @@
     if (gap) act.push('Raise RFI – finish not on drawings or Room Finishes Schedule');
     if (/^As similar function finishing/.test(r.ifc[part] || '')) act.push('Confirm with the consultant – finish taken as similar function');
     if (!sds.length) act.push('Submit shop drawing');
-    sds.forEach(function (s) { if (/^[EGD]/.test(s.c)) act.push('Resubmit ' + s.no + ' (' + s.c + ')'); });
+    sds.forEach(function (s) { if (/^[EGDR]/.test(s.c)) act.push('Resubmit ' + s.no + ' (' + s.c + ')'); });
     mts.forEach(function (m) { if (!/^Approved/.test(m.s)) act.push('Get ' + m.c + ' approved'); });
     if (v < 100) act.push(v ? 'Site ' + v + '% – complete' : 'Not started on site');
     return { html: '<tr><th scope="row">' + label + '</th><td><b>' + esc(codes.join(', ') || '–') + '</b><div class="sbs">' + (gap ? '<span class="sbact">Not on drawings or schedule</span>' : esc((r.ifc[part] || '').slice(0, 110))) + '</div></td>' +
@@ -58,9 +58,11 @@
     if (r.dr.length) h += '<section><h2>Doors</h2><div class="sbtbl"><table><tbody>' + r.dr.map(function (x) { return '<tr><th>' + esc(x.tag) + '</th><td>' + esc([x.type, x.fire, x.ac, x.size, x.th].filter(Boolean).join(' · ')) + '<div class="sbs">' + esc(x.fin) + '</div></td></tr>'; }).join('') + '</tbody></table></div></section>';
     h += '<section><h2>Shop drawings &amp; approvals</h2><div class="sbtbl"><table><thead><tr><th>Document</th><th>Subject</th><th>Code</th><th>Meaning</th></tr></thead><tbody>' +
       (r.sd.length ? r.sd.map(function (s) { return '<tr><th>' + lnk(s.no, s.u) + '</th><td>' + esc(s.t) + '</td><td>' + chip(s.c) + '</td><td class="sbs">' + codeMeaning(s.c) + '</td></tr>'; }).join('') : '<tr><td colspan="4" class="sbna">No shop drawing found in the register.</td></tr>') + '</tbody></table></div></section>';
+    if (window.RoomDocs) h += RoomDocs.html(k, d.baseLevel, { sb: true, skip: r.sd.map(function (s) { return s.no; }).concat((r.tq || []).map(function (x) { return x[0]; })) });
     if (r.it.length) h += '<section><h2>Furniture, equipment &amp; fit-out</h2><div class="sbtbl"><table><tbody>' + r.it.map(function (x) { return '<tr><th>' + esc(x.tag) + '</th><td>' + esc(x.pk) + ' – ' + esc(x.d) + (x.f ? '<div class="sbs">' + esc(x.f) + '</div>' : '') + '</td><td class="sbs">' + esc(x.mts) + '</td></tr>'; }).join('') + '</tbody></table></div></section>';
     if (r.mt.length) h += '<section><h2>Materials (MTS)</h2><div class="sbtbl"><table><tbody>' + r.mt.map(function (m) { return '<tr><th>' + lnk(m.c, m.u) + '</th><td>' + esc(m.m) + (m.p ? ' – ' + esc(m.p) : '') + '</td></tr>'; }).join('') + '</tbody></table></div></section>';
     var acts = []; rows.forEach(function (x, i) { x.act.forEach(function (a) { acts.push(['Walls', 'Floor', 'Ceiling'][i] + ': ' + a); }); });
+    if (window.RoomDocs) acts = acts.concat(RoomDocs.actions(k));
     var TQ = window.REGISTER_TQ || {};
     if (r.tq && r.tq.length) h += '<section><h2>Technical queries &amp; instructions</h2><div class="sbtbl"><table><thead><tr><th>TQ</th><th>Subject / why it applies</th><th>Status</th><th>Reply</th></tr></thead><tbody>' + r.tq.map(function (x) { var t = TQ[x[0]] || {}; return '<tr><th>' + lnk(x[0], t.u) + '</th><td>' + esc(t.s || '') + '<div class="sbs">' + esc(x[1]) + '</div></td><td>' + esc(t.st || '') + '</td><td class="sbs">' + esc((t.h || t.r || '').slice(0, 300)) + '</td></tr>'; }).join('') + '</tbody></table></div></section>';
     h += '<section><h2>Open actions</h2>' + (acts.length ? '<ol class="sbacts">' + acts.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ol>' : '<div class="sbs">None.</div>') + '</section>';

@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "src": "Walls coordination tracker 27/12/2026; JCDC replies to 30/12/2026"
+ },
+ "tr": {
+  "04612": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0016 - Wiring devices adjustment proposal - Wall finishing at L00-P002"
+  },
+  "04655": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0017 - Wiring devices adjustment proposal - Wall finishing at L00-P002 & P003"
+  },
+  "04698": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0019 - Wiring devices adjustment proposal - Wall finishing at L00-P002"
+  },
+  "04699": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0020 - Wiring devices adjustment proposal - Wall finishing at L00-P003"
+  },
+  "04746": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0021 - Wiring device adjustment proposal for wall finishing - L00-P002 - Corridor 3"
+  },
+  "04781": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0023 - Sketch submission  Wiring device adjustment proposal for wall finishing - L00-P002 - Corridor 2 & 6"
+  },
+  "04837": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0024 - Sketch submission  Wiring device adjustment proposal for wall finishing - Batch 8  00-P002 & P003"
+  },
+  "04877": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0028 - SK submission  Wiring device adjustment proposal for wall finishing - Batch 9  L00-P003"
+  },
+  "04933": {
+   "c": "G",
+   "f": "JCD-OPE-MBL-ETS-DSK-0029 - Sketch submission   Wiring device adjustment proposal for wall finishing - Batch 14  L00-P003 & P004",
+   "n": "Corridor elevations still to be approved; resubmit with comments closed."
+  },
+  "05065": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0032 - Sketch submission l Wiring device adjustment proposal for wall finishing - Batch 16  L01-P003"
+  },
+  "05160": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0034 - Sketch submission  Wiring device adjustment proposal for wall finishing - Batch 18  L01-P003"
+  },
+  "05287": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0041 - Wiring devices adjustment proposal - Wall finishing at L00-P001 & P00 2 (Batch 24)"
+  },
+  "05299": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0045 Wiring devices adjustment proposal - Wall finishing (Batch 18)"
+  },
+  "05315": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0046 - Wiring devices adjustment proposal - Wall finishing (Batch 15)"
+  },
+  "05334": {
+   "f": "JCD-OPE-MBL-ETS-DSK-0048 - Wiring devices adjustment proposal - Wall finishing (Batch 10)FOH"
+  },
+  "06746": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0061 -  Wall Coordination TR - Batch 38 Submission"
+  },
+  "06762": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0062 -  Wall Coordination TR - Batch 18 Submission"
+  },
+  "06764": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0063 - Wall Coordination TR - Batch 37 Submission"
+  },
+  "06777": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0064 -  Wall Coordination TR - Batch 3 Submission"
+  },
+  "06781": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0065 -  Wall Coordination TR - Batch 17 Submission"
+  },
+  "06821": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0066 - Wall Coordination TR - Batch 20 Submission"
+  },
+  "06823": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0067 - Wall Coordination TR - Batch 21 Submission"
+  },
+  "06840": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0068 -  Wall Coordination TR - Batch 19 Submission"
+  },
+  "06847": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0069 -  Wall Coordination TR - Batch 6 Submission"
+  },
+  "06991": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0070 -  Wall Coordination TR - Batch 26 Submission"
+  },
+  "06994": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0071 -  Wall Coordination TR - Batch 22 Submission"
+  },
+  "06995": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0072 - Wall Coordination TR - Batch 10 Submission"
+  },
+  "06996": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0073 - Wall Coordination TR - Batch 36 Submission"
+  },
+  "06997": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0074 -  Wall Coordination TR - Batch 27 Submission"
+  },
+  "07039": {
+   "c": "",
+   "f": "JCD-OPE-MBL-ETS-DSK-0075 -  Wall Coordination TR - Batch 23 Submission"
+  },
+  "07159": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0077 -  Wall Coordination TR – Stairs 03 Submission"
+  },
+  "07160": {
+   "c": "E",
+   "f": "JCD-OPE-MBL-ETS-DSK-0078 -  Wall Coordination TR – Batch 50 Submission"
+  },
+  "07161": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0079 -  Wall Coordination TR – Stairs 07 Submission"
+  },
+  "07191": {
+   "c": "E",
+   "f": "JCD-OPE-MBL-ETS-DSK-0080 - Wall Coordination TR – Stairs 09 Submission",
+   "n": "JCDC reply 28/12/2026: sheets in the K&A set are Code B and may proceed; sheets in the ABECO set are Code E, revise and resubmit."
+  },
+  "07208": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0081 - Wall Coordination TR – Batch 25 Submission"
+  },
+  "07261": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0082 - Wall Coordination TR - Batch 48 Submission"
+  },
+  "07262": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0083 - Wall Coordination TR – Exit Stairs 01"
+  },
+  "07263": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0084 -  Wall Coordination TR – Exit Stairs 02"
+  },
+  "07264": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0085 - Wall Coordination TR – CP Egress Stairs"
+  },
+  "07265": {
+   "c": "B",
+   "f": "JCD-OPE-MBL-ETS-DSK-0086 - Wall Coordination TR – Batch 47 Submission"
+  },
+  "07287": {
+   "c": "E",
+   "f": "JCD-OPE-MBL-ETS-DSK-0087 - Wall Coordination TR – Batch 15",
+   "n": "JCDC reply 30/12/2026: revise and resubmit."
+  }
+ }
+}

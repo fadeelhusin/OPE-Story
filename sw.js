@@ -1,4 +1,4 @@
-const CACHE = 'ope-story-v46';
+const CACHE = 'ope-story-v47';
 const DWG_CACHE = 'joh-dwg-v1';
 const HD_CACHE = 'joh-hd-v3';
 const ASSETS = [
@@ -19,6 +19,8 @@ const ASSETS = [
   "./site.js",
   "./finishes.js",
   "./register.js",
+  "./roomdocs.js",
+  "./roomdocs-view.js",
   "./storyboard.js",
   "./photos.js",
   "./search.js",
